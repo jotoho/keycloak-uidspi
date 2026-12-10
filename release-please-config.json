@@ -1,0 +1,9 @@
+{
+  "bootstrap-sha": "3014aff860177875edc4272cc740e1e37f365fdf",
+  "packages": {
+    ".": {
+      "release-type": "maven",
+      "release-as": "1.0.1"
+    }
+  }
+}
