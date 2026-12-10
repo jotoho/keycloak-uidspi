@@ -77,6 +77,6 @@ public final class UIDProtocolMapper extends AbstractOIDCProtocolMapper implemen
     }
 
     @Override public String getId() {
-        return "de.fh-swf.uidspi";
+        return "fhswf-uidspi";
     }
 }
