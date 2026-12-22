@@ -65,11 +65,11 @@ public final class UIDProtocolMapper extends AbstractOIDCProtocolMapper implemen
     }
 
     @Override public String getDisplayType() {
-        return "Assigns and persists unique Linux UIDs on user's first appearance.";
+        return "Assign unique UserIDs";
     }
 
     @Override public String getHelpText() {
-        return "Custom ProtocolMapper for adding UID attributes to users when needed.";
+        return "Custom ProtocolMapper for adding UID attributes to users on client login, if missing.";
     }
 
     @Override public List<ProviderConfigProperty> getConfigProperties() {
